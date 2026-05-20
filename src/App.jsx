@@ -1,27 +1,7 @@
-import "./App.css";
-
-function App() {
+export default function App() {
   return (
-    <>
-      <nav className="navbar">
-        <h2>Help Mate</h2>
-      </nav>
-
-      <div className="container">
-        <h1 className="title">Help Mate</h1>
-
-        <p className="description">
-          Welcome to Help Mate.
-          This website helps users find tools,
-          guides, apps, and support easily.
-        </p>
-
-        <button className="btn">
-          Get Started
-        </button>
-      </div>
-    </>
+    <div>
+      <h1>Hello Help Mate</h1>
+    </div>
   );
 }
-
-export default App;
